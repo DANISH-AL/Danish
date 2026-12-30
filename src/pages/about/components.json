@@ -1,0 +1,15 @@
+{
+  "BodyAttrs": {
+    "className": "about-page",
+    "chatter": "about"
+  },
+  "AboutHero": {
+    "lang": "en"
+  },
+  "PageBoot": {
+    "greet": "atAbout"
+  },
+  "Journey": {
+    "lang": "en"
+  }
+}

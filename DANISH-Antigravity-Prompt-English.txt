@@ -1,0 +1,40 @@
+Open my existing DANISH portfolio in Antigravity and show me the working local website in a browser. Preserve the English-only design, content, images, motion, sound and interactions. Keep the header and navigation free of any language toggle on desktop, tablet and mobile.
+
+1. Open the project
+
+Extract the ZIP into a fresh folder if necessary. Find the directory containing package.json, package-lock.json, build.cjs, src/, public/, scripts/ and dist/. Work from that directory. Read README.md, package.json and the source. Use the supplied project as the reference. Do not scaffold another app, fetch another website, upgrade packages, change frameworks, rewrite styles or replace artwork.
+
+2. Show the packaged preview
+
+Check node --version and npm --version. Use Node.js 22 or later. Run npm start and open http://127.0.0.1:4173/ in a browser. The included dist/ works without installing dependencies. If the port is busy, set PORT to an available port and open the URL displayed by the server.
+
+If Node is unavailable, preview the included build with python -m http.server 4173 --bind 127.0.0.1 --directory dist or its python3 equivalent. Serve dist/ at the web root with directory index support. Opening HTML files directly will break asset paths.
+
+3. Verify the editable build
+
+Keep the packaged preview available. In a second terminal, use the project directory and run these commands in order.
+
+npm ci --include=dev
+npm run build
+npm run verify
+
+The prebuild step copies public/ to dist/. React and esbuild produce 22 English portfolio pages and a client bundle. Pixel Palette is a standalone HTML tool copied from public/tools/palette/. The only RSS feed is public/blog/feed.xml. If installation is blocked, keep the packaged build running and report the specific error.
+
+4. Preserve the project
+
+Keep the HTML templates, @@ComponentName@@ markers, components.json data, links and metadata in src/pages/. Preserve src/profile.json, the scene and audio logic in src/motion.js, and the component wiring in src/components.js and src/client.js. Preserve public/portfolio.css, public/theme.js and all local media, including responsive images, fonts, signature, portrait, CV and project illustrations.
+
+If a genuine runtime issue appears, fix its cause in the source or build script. Rebuild, rerun verification and compare against the first preview. Changes made only in dist/ can be overwritten. If the site works, leave the files unchanged.
+
+5. Test in the browser
+
+Check the rebuilt site around 1440px, 768px and 390px wide. Refresh after the rebuild and wait for the opening signature to finish. Look for missing assets, clipped text, horizontal overflow, broken links and console errors.
+
+- Confirm the signature, sky, moving clouds, Tejo guide, hero buttons, profile photo, timeline, number cards, project deck and animated DANISH footer.
+- Test desktop and mobile navigation, both themes, reduced motion, sound and music. Interact with the page before testing audio.
+- Open the seven-project gallery, try search and filters, visit a case study and return to the gallery. Refresh a nested URL directly. Try Pixel Palette at /tools/palette/.
+- Check About, Services, Blog and /blog/feed.xml. Verify that Download CV opens the included PDF. Check the WhatsApp draft destination without sending a message or submitting personal data.
+
+6. Hand back the local preview
+
+Leave one working local server running. Return the preview URL, build and verification results, any untested checks and a short list of changed files with reasons. Keep everything local. Do not publish, change domains or indexing, connect accounts or push to a repository without a separate request.

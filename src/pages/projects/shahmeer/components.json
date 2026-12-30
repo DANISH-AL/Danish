@@ -1,0 +1,17 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page case-page",
+    "chatter": "case"
+  },
+  "CaseView": {
+    "slug": "shahmeer",
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "All Hands — DANISH",
+        "description": "A portfolio that introduces a developer through a six-arm illustration. Each hand carries a different tool and tells part of the story.",
+        "imageAlt": "All Hands"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page case-page",
+    "chatter": "case"
+  },
+  "CaseView": {
+    "slug": "business",
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Business Management — DANISH",
+        "description": "A shared workspace for business operations, with secure sign-in, user roles and an admin dashboard.",
+        "imageAlt": "Business Management"
+      }
+    }
+  }
+}

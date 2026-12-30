@@ -1,0 +1,614 @@
+{
+  "person": {
+    "name": "DANISH",
+    "shortName": "DANISH",
+    "email": "danishaliali887@gmail.com",
+    "phone": "923020891417",
+    "location": "Pakistan",
+    "timeZone": "Asia/Karachi",
+    "cv": "assets/docs/DANISH-CV.pdf",
+    "socials": [
+      {
+        "label": "GitHub",
+        "handle": "@DANISH-AL",
+        "url": "https://github.com/DANISH-AL"
+      },
+      {
+        "label": "LinkedIn",
+        "handle": "in/danish-haroon-ali",
+        "url": "https://www.linkedin.com/in/danish-haroon-ali"
+      },
+      {
+        "label": "Projects",
+        "handle": "Repositories",
+        "url": "https://github.com/DANISH-AL?tab=repositories"
+      },
+      {
+        "label": "Profile",
+        "handle": "DANISH-AL",
+        "url": "https://github.com/DANISH-AL/Profile"
+      }
+    ],
+    "profiles": []
+  },
+  "education": [
+    {
+      "period": "2020 — 2022",
+      "school": "M.T.B College",
+      "degree": {
+        "en": "FSc · Pre-Medical"
+      }
+    },
+    {
+      "period": "2022 — 2026",
+      "school": "KFUEIT",
+      "degree": {
+        "en": "BS Software Engineering"
+      }
+    }
+  ],
+  "experience": [
+    {
+      "period": {
+        "en": "2024"
+      },
+      "role": {
+        "en": "Mobile App Intern"
+      },
+      "org": "Xpertspot",
+      "body": {
+        "en": "I built and tested React Native screens alongside the app development team."
+      },
+      "tags": [
+        "React Native",
+        "Frontend",
+        "Testing"
+      ]
+    },
+    {
+      "period": {
+        "en": "2024"
+      },
+      "role": {
+        "en": "Data Entry Analyst"
+      },
+      "org": "Upwork",
+      "body": {
+        "en": "I checked records for inconsistencies and kept a local client’s data up to date."
+      },
+      "tags": [
+        "Data management",
+        "MS Office"
+      ]
+    },
+    {
+      "period": {
+        "en": "2025"
+      },
+      "role": {
+        "en": "Aspire Leaders Program"
+      },
+      "org": "Aspire Institute",
+      "body": {
+        "en": "I joined the second cohort and spent three months developing leadership and communication skills."
+      },
+      "tags": [
+        "Leadership",
+        "Collaboration"
+      ]
+    },
+    {
+      "period": {
+        "en": "2026"
+      },
+      "role": {
+        "en": "Software Engineering Projects"
+      },
+      "org": "DANISH",
+      "body": {
+        "en": "I built a business platform for my final year and explored image analysis with Python."
+      },
+      "tags": [
+        "Python",
+        "JavaScript",
+        "Flutter"
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "tone": "sky",
+      "value": "2",
+      "label": {
+        "en": "College"
+      },
+      "title": {
+        "en": "Years of pre-medical study"
+      },
+      "body": {
+        "en": "I studied science at M.T.B College before switching to software."
+      }
+    },
+    {
+      "tone": "brand",
+      "value": "3",
+      "label": {
+        "en": "Leadership"
+      },
+      "title": {
+        "en": "Months at Aspire"
+      },
+      "body": {
+        "en": "I joined the second cohort of the Aspire Leaders Program."
+      }
+    },
+    {
+      "tone": "white",
+      "value": "4",
+      "label": {
+        "en": "University"
+      },
+      "title": {
+        "en": "Years of engineering"
+      },
+      "body": {
+        "en": "Khawaja Fareed University of Engineering & Information Technology, Pakistan."
+      }
+    },
+    {
+      "tone": "sky",
+      "value": "2",
+      "label": {
+        "en": "Mobile"
+      },
+      "title": {
+        "en": "Mobile frameworks"
+      },
+      "body": {
+        "en": "React Native at Xpertspot and Flutter for Minority."
+      }
+    },
+    {
+      "tone": "brand",
+      "value": "2",
+      "label": {
+        "en": "AI"
+      },
+      "title": {
+        "en": "Computer vision demos"
+      },
+      "body": {
+        "en": "Object detection and image classification with Python."
+      }
+    },
+    {
+      "tone": "white",
+      "value": "1",
+      "label": {
+        "en": "Operations"
+      },
+      "title": {
+        "en": "Central dashboard"
+      },
+      "body": {
+        "en": "A shared admin workspace for my final year project."
+      }
+    },
+    {
+      "tone": "brand",
+      "value": "7",
+      "label": {
+        "en": "Selected work"
+      },
+      "title": {
+        "en": "Projects to explore"
+      },
+      "body": {
+        "en": "From a one-pixel colour picker to a business management platform."
+      }
+    }
+  ],
+  "technologies": [
+    {
+      "name": "HTML5",
+      "logo": "assets/logos/1.svg",
+      "width": 253,
+      "height": 88
+    },
+    {
+      "name": "CSS3",
+      "logo": "assets/logos/2.svg",
+      "width": 219,
+      "height": 88
+    },
+    {
+      "name": "JavaScript",
+      "logo": "assets/logos/3.svg",
+      "width": 320,
+      "height": 88
+    },
+    {
+      "name": "React Native",
+      "logo": "assets/logos/4.svg",
+      "width": 357,
+      "height": 88
+    },
+    {
+      "name": "Flutter",
+      "logo": "assets/logos/5.svg",
+      "width": 236,
+      "height": 88
+    },
+    {
+      "name": "Python",
+      "logo": "assets/logos/6.svg",
+      "width": 249,
+      "height": 88
+    },
+    {
+      "name": "GitHub",
+      "logo": "assets/logos/7.svg",
+      "width": 245,
+      "height": 88
+    }
+  ],
+  "projects": [
+    {
+      "slug": "business",
+      "short": "Business System",
+      "client": "Final year project",
+      "year": 2026,
+      "cover": "assets/projects/business/hero.webp",
+      "gallery": [
+        "assets/projects/business/detail.webp"
+      ],
+      "disciplines": [
+        "web",
+        "backend"
+      ],
+      "stack": [
+        "Authentication",
+        "Role-based access",
+        "Admin dashboard"
+      ],
+      "title": {
+        "en": "Business Management"
+      },
+      "category": {
+        "en": "Operations dashboard"
+      },
+      "summary": {
+        "en": "A shared workspace for business operations, with secure sign-in, user roles and an admin dashboard."
+      },
+      "problem": {
+        "en": "Different teams need access to different tools. An administrator also needs one place to manage people and permissions across the business."
+      },
+      "approach": {
+        "en": "For my final year project, I built a centralized business management system. I mapped the main workflows, added role-based access and tested how the interface behaves under each role. I also documented the system so the team could extend it."
+      },
+      "metrics": [
+        {
+          "value": "1",
+          "label": {
+            "en": "Central workspace"
+          }
+        },
+        {
+          "value": "RBAC",
+          "label": {
+            "en": "Role-based access"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "shahmeer",
+      "short": "All Hands",
+      "client": "Shahmeer",
+      "year": 2026,
+      "url": "https://shahmeer-mu.vercel.app",
+      "cover": "assets/projects/shahmeer/hero.webp",
+      "gallery": [
+        "assets/projects/shahmeer/detail.webp"
+      ],
+      "disciplines": [
+        "web"
+      ],
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "React",
+        "CSS"
+      ],
+      "title": {
+        "en": "All Hands"
+      },
+      "category": {
+        "en": "Interactive portfolio"
+      },
+      "summary": {
+        "en": "A portfolio that introduces a developer through a six-arm illustration. Each hand carries a different tool and tells part of the story."
+      },
+      "problem": {
+        "en": "A long list of technical skills can make a personal portfolio feel like a job description. I wanted the opening scene to show how the skills fit together."
+      },
+      "approach": {
+        "en": "I layered separate arm illustrations around one central figure, then used responsive sizing and motion to connect each tool to a service. The artwork stays legible as the viewport narrows."
+      },
+      "metrics": [
+        {
+          "value": "6",
+          "label": {
+            "en": "Illustrated arms"
+          }
+        },
+        {
+          "value": "1",
+          "label": {
+            "en": "Developer"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "palette",
+      "short": "Pixel Palette",
+      "client": "Side project",
+      "year": 2026,
+      "url": "/tools/palette/",
+      "cover": "assets/projects/palette/hero.webp",
+      "gallery": [
+        "assets/projects/palette/detail.webp"
+      ],
+      "disciplines": [
+        "web"
+      ],
+      "stack": [
+        "JavaScript",
+        "HTML Canvas",
+        "CSS"
+      ],
+      "title": {
+        "en": "Pixel Palette"
+      },
+      "category": {
+        "en": "Colour picker"
+      },
+      "summary": {
+        "en": "Sample a pixel from an illustration, collect a palette and copy the colours into a stylesheet."
+      },
+      "problem": {
+        "en": "A picture rarely appears on screen at its original size. Directly reading the cursor position can return the wrong colour."
+      },
+      "approach": {
+        "en": "I map touch and mouse coordinates to the original image dimensions before sampling the canvas. Each saved swatch becomes a reusable CSS variable."
+      },
+      "metrics": [
+        {
+          "value": "1 px",
+          "label": {
+            "en": "Sampling precision"
+          }
+        },
+        {
+          "value": "CSS",
+          "label": {
+            "en": "Palette export"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "minority",
+      "short": "Minority",
+      "client": "Community app",
+      "year": 2024,
+      "url": "https://github.com/DANISH-AL/minority",
+      "cover": "assets/projects/minority/hero.webp",
+      "gallery": [
+        "assets/projects/minority/detail.webp"
+      ],
+      "disciplines": [
+        "mobile"
+      ],
+      "stack": [
+        "Flutter",
+        "Dart"
+      ],
+      "title": {
+        "en": "Minority"
+      },
+      "category": {
+        "en": "Flutter app"
+      },
+      "summary": {
+        "en": "A mobile space for community conversations, local meetups, support and video guides."
+      },
+      "problem": {
+        "en": "Group conversations, meeting details and support resources are often spread across several apps. That makes information hard to find when it matters."
+      },
+      "approach": {
+        "en": "I built a Flutter interface that separates live conversations from meetups and longer guides. Reusable components carry the same navigation patterns through the app."
+      },
+      "metrics": [
+        {
+          "value": "Dart",
+          "label": {
+            "en": "Language"
+          }
+        },
+        {
+          "value": "Flutter",
+          "label": {
+            "en": "Mobile interface"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "brain",
+      "short": "MRI Demo",
+      "client": "Computer vision",
+      "year": 2026,
+      "url": "https://github.com/DANISH-AL/Brain-Tumor-Detection",
+      "cover": "assets/projects/brain/hero.webp",
+      "gallery": [
+        "assets/projects/brain/detail.webp"
+      ],
+      "disciplines": [
+        "ai",
+        "web"
+      ],
+      "stack": [
+        "Python",
+        "Streamlit",
+        "YOLOv8"
+      ],
+      "title": {
+        "en": "Brain Tumor Detection"
+      },
+      "category": {
+        "en": "MRI research demo"
+      },
+      "summary": {
+        "en": "A computer vision demo that shows model predictions and confidence scores on MRI images."
+      },
+      "problem": {
+        "en": "A table of prediction coordinates is difficult to compare with the image a model processed."
+      },
+      "approach": {
+        "en": "I connected a YOLOv8 model to a Streamlit interface that overlays prediction boxes on the image. This project demonstrates the model output for educational use only."
+      },
+      "metrics": [
+        {
+          "value": "YOLOv8",
+          "label": {
+            "en": "Detection model"
+          }
+        },
+        {
+          "value": "Python",
+          "label": {
+            "en": "Demo application"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "skin",
+      "short": "Skin Demo",
+      "client": "Computer vision",
+      "year": 2026,
+      "url": "https://github.com/DANISH-AL/skin-disease-detection",
+      "cover": "assets/projects/skin/hero.webp",
+      "gallery": [
+        "assets/projects/skin/detail.webp"
+      ],
+      "disciplines": [
+        "ai",
+        "backend",
+        "api"
+      ],
+      "stack": [
+        "Python",
+        "Image preprocessing",
+        "Authentication"
+      ],
+      "title": {
+        "en": "Skin Disease Detection"
+      },
+      "category": {
+        "en": "Image classification"
+      },
+      "summary": {
+        "en": "A Python research app with separate sign-in, image processing and model prediction steps."
+      },
+      "problem": {
+        "en": "A prediction demo needs to handle uploads and account access while keeping model code easy to test on its own."
+      },
+      "approach": {
+        "en": "I separated account routes from prediction routes and kept model loading in its own module. The result is an educational example of connecting a classifier to a web application."
+      },
+      "metrics": [
+        {
+          "value": "API",
+          "label": {
+            "en": "Prediction route"
+          }
+        },
+        {
+          "value": "Web",
+          "label": {
+            "en": "Research demo"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "profile",
+      "short": "Profile",
+      "client": "Personal project",
+      "year": 2026,
+      "url": "https://github.com/DANISH-AL/Profile",
+      "cover": "assets/projects/profile/hero.webp",
+      "gallery": [
+        "assets/projects/profile/detail.webp"
+      ],
+      "disciplines": [
+        "web"
+      ],
+      "stack": [
+        "HTML",
+        "CSS",
+        "Markdown",
+        "GitHub"
+      ],
+      "title": {
+        "en": "Developer Profile"
+      },
+      "category": {
+        "en": "Developer profile"
+      },
+      "summary": {
+        "en": "An illustrated GitHub profile with a short introduction and a direct path into my code."
+      },
+      "problem": {
+        "en": "A repository name rarely explains what a visitor can actually try. The profile needed a simple way to introduce each project."
+      },
+      "approach": {
+        "en": "I paired a custom banner with a project index, then added short notes about the main interaction in each project and links to the code."
+      },
+      "metrics": [
+        {
+          "value": "GitHub",
+          "label": {
+            "en": "Project hub"
+          }
+        },
+        {
+          "value": "README",
+          "label": {
+            "en": "Profile format"
+          }
+        }
+      ]
+    }
+  ],
+  "disciplines": {
+    "web": {
+      "en": "Web"
+    },
+    "mobile": {
+      "en": "Mobile"
+    },
+    "backend": {
+      "en": "Backend"
+    },
+    "api": {
+      "en": "API"
+    },
+    "ai": {
+      "en": "AI"
+    }
+  }
+}

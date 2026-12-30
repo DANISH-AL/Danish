@@ -1,0 +1,17 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page case-page",
+    "chatter": "case"
+  },
+  "CaseView": {
+    "slug": "brain",
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Brain Tumor Detection — DANISH",
+        "description": "A computer vision demo that shows model predictions and confidence scores on MRI images.",
+        "imageAlt": "Brain Tumor Detection"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "danish-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "prebuild": "node scripts/prepare.cjs",
+    "build": "node build.cjs",
+    "start": "node scripts/serve.cjs",
+    "preview": "node scripts/serve.cjs",
+    "dev": "npm run build && npm run preview",
+    "verify": "node scripts/verify.cjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

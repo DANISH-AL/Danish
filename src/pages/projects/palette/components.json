@@ -1,0 +1,17 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page case-page",
+    "chatter": "case"
+  },
+  "CaseView": {
+    "slug": "palette",
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Pixel Palette — DANISH",
+        "description": "Sample a pixel from an illustration, collect a palette and copy the colours into a stylesheet.",
+        "imageAlt": "Pixel Palette"
+      }
+    }
+  }
+}

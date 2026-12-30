@@ -1,0 +1,15 @@
+{
+  "BodyAttrs": {
+    "className": "contact-page",
+    "chatter": "contact-page"
+  },
+  "MessageComposer": {
+    "lang": "en"
+  },
+  "ContactHere": {
+    "lang": "en"
+  },
+  "PageBoot": {
+    "greet": "atContact"
+  }
+}

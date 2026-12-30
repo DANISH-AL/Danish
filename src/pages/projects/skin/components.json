@@ -1,0 +1,17 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page case-page",
+    "chatter": "case"
+  },
+  "CaseView": {
+    "slug": "skin",
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Skin Disease Detection — DANISH",
+        "description": "A Python research app with separate sign-in, image processing and model prediction steps.",
+        "imageAlt": "Skin Disease Detection"
+      }
+    }
+  }
+}

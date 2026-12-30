@@ -1,0 +1,297 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page svc-page",
+    "chatter": "services"
+  },
+  "ServiceView": {
+    "page": {
+      "path": "/services/",
+      "slug": null,
+      "meta": {
+        "title": {
+          "en": "Web Design & Development Services from $490 | DANISH"
+        },
+        "description": {
+          "en": "Landing pages and company websites by DANISH, a full-stack developer in Pakistan. Fixed USD quotes within a day, fast static sites, and you own the code and every account."
+        }
+      },
+      "crumb": {
+        "en": "Services"
+      },
+      "eyebrow": {
+        "en": "Services"
+      },
+      "h1": {
+        "en": "Websites and landing pages, built by one developer"
+      },
+      "hook": {
+        "en": "Choose a landing page or business website and see the price before we speak."
+      },
+      "lead": {
+        "en": "I am DANISH, a full-stack developer based in Pakistan. I build campaign pages and business websites. I handle the details with you personally, from choosing what belongs on the page to publishing it."
+      },
+      "chips": [
+        {
+          "en": "From $490"
+        },
+        {
+          "en": "Fixed quote within a day"
+        },
+        {
+          "en": "Three months of fixes"
+        }
+      ],
+      "wa": {
+        "en": "Hi DANISH, I'd like a quote for a website."
+      },
+      "answer": {
+        "en": "In short: landing pages from $490 (2–4 working days), company websites from $990 (about a week), corporate sites from $1,490. Every package includes a phone-first design, contact buttons, basic SEO and deployment. You pay 50% up front and 50% at handover, and the domain, hosting account and code end up in your name."
+      },
+      "glance": {
+        "tag": {
+          "en": "Fixed written quote · Direct with developer"
+        },
+        "stats": [
+          {
+            "label": {
+              "en": "Landing Page"
+            },
+            "prefix": {
+              "en": "from"
+            },
+            "tier": "lp-static",
+            "detail": {
+              "en": "Ready in 2–4 working days"
+            }
+          },
+          {
+            "label": {
+              "en": "Company Website"
+            },
+            "prefix": {
+              "en": "from"
+            },
+            "tier": "cp-static",
+            "detail": {
+              "en": "2–5 pages · about 1 week"
+            }
+          },
+          {
+            "label": {
+              "en": "Corporate Site"
+            },
+            "prefix": {
+              "en": "from"
+            },
+            "tier": "corp-static",
+            "detail": {
+              "en": "6–10 pages · 1–2 weeks"
+            }
+          },
+          {
+            "label": {
+              "en": "Payment Terms"
+            },
+            "value": {
+              "en": "50% / 50%"
+            },
+            "detail": {
+              "en": "2 stages: upfront & handover"
+            }
+          }
+        ],
+        "perksLabel": {
+          "en": "All packages include"
+        },
+        "perks": [
+          {
+            "en": "Phone-first design"
+          },
+          {
+            "en": "WhatsApp & contact"
+          },
+          {
+            "en": "Basic SEO"
+          },
+          {
+            "en": "Full deployment"
+          },
+          {
+            "en": "Domain & code in your name"
+          },
+          {
+            "en": "Analytics & Meta Pixel"
+          }
+        ]
+      },
+      "cases": [
+        {
+          "slug": "shahmeer",
+          "note": {
+            "en": "Interactive portfolio"
+          }
+        },
+        {
+          "slug": "palette",
+          "note": {
+            "en": "Colour picker"
+          }
+        },
+        {
+          "slug": "business",
+          "note": {
+            "en": "Operations dashboard"
+          }
+        }
+      ],
+      "tiers": {
+        "title": {
+          "en": "Prices"
+        },
+        "lead": {
+          "en": "These are starting prices. Your final price is fixed in the written quote before you pay anything."
+        },
+        "ids": [
+          "lp-static",
+          "lp-cms",
+          "cp-static",
+          "cp-cms",
+          "corp-static",
+          "corp-cms",
+          "store"
+        ]
+      },
+      "umkm": {
+        "title": {
+          "en": ""
+        },
+        "body": [
+          {
+            "en": ""
+          },
+          {
+            "en": ""
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "q": {
+            "en": "How much does a website cost?"
+          },
+          "a": {
+            "en": "A single landing page starts at $490. A business site with 2–5 pages starts at $990, and larger sites start at $1,490. I confirm a fixed fee based on your page list and features before you pay."
+          }
+        },
+        {
+          "q": {
+            "en": "Are the domain and hosting included?"
+          },
+          "a": {
+            "en": "No. You can use a domain you already own. Static hosting is free for this package. If you choose a CMS, I include the cost of running its server in your quote."
+          }
+        },
+        {
+          "q": {
+            "en": "What does it cost after launch?"
+          },
+          "a": {
+            "en": "Renew the domain for a static site and the domain plus hosting for a CMS. Optional monthly support costs $25 for a static site or $50 for a CMS."
+          }
+        },
+        {
+          "q": {
+            "en": "Can I edit the site myself?"
+          },
+          "a": {
+            "en": "Yes, if you choose a CMS. I handle updates to static sites. Three small edits are free in year one, then each request starts at $90."
+          }
+        },
+        {
+          "q": {
+            "en": "How long does it take?"
+          },
+          "a": {
+            "en": "Allow 2–5 working days for a landing page, 1–3 weeks for a business website or 2–3 weeks for a store. I count from receipt of the deposit and content."
+          }
+        },
+        {
+          "q": {
+            "en": "Is the deposit refundable?"
+          },
+          "a": {
+            "en": "Once I begin the build, the deposit is nonrefundable. You can review the full proposal before you commit."
+          }
+        },
+        {
+          "q": {
+            "en": "Will you get me to page one of Google?"
+          },
+          "a": {
+            "en": "No one can guarantee a search position. I write titles and descriptions, organise the headings, create a sitemap and optimise page speed. Your content and the competition also affect visibility."
+          }
+        },
+        {
+          "q": {
+            "en": "Do you work with clients outside Pakistan?"
+          },
+          "a": {
+            "en": "Yes. I work in English from Pakistan (UTC+5). We can meet online, review a live link and hand over the files remotely. I send quotes within 24 hours."
+          }
+        },
+        {
+          "q": {
+            "en": "Who owns the site when it's done?"
+          },
+          "a": {
+            "en": "You own the finished work and code once you pay the balance. Unless we agree to keep it private, I may feature the site in my portfolio."
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Web Design & Development Services from $490 | DANISH",
+        "description": "Landing pages and company websites by DANISH, a full-stack developer in Pakistan. Fixed USD quotes within a day, fast static sites, and you own the code and every account.",
+        "imageAlt": "Hi, I’m DANISH, fullstack developer — the DANISH mascot says hello"
+      }
+    },
+    "articles": {
+      "en": [
+        {
+          "title": "A school website budget for the next academic year",
+          "path": "/blog/school-website-cost/",
+          "excerpt": "Estimate the cost of an admissions page, a school profile or a site that teachers can update. Keep the annual expenses separate.",
+          "minutes": 6,
+          "cover": {
+            "src": "/blog-covers/4a651a5f593902a5-960.webp",
+            "srcSet": "/blog-covers/4a651a5f593902a5-480.webp 480w, /blog-covers/4a651a5f593902a5-960.webp 960w",
+            "alt": "Green-walled school building with a clay tile roof and wooden benches on the veranda in late afternoon sun"
+          }
+        },
+        {
+          "title": "How to budget for a company website",
+          "path": "/blog/company-website-cost/",
+          "excerpt": "Compare page layouts, editorial access and yearly expenses before you accept a website proposal.",
+          "minutes": 6,
+          "cover": {
+            "src": "/blog-covers/business.avif",
+            "alt": "Office team gathered around a laptop, reviewing a company website"
+          }
+        },
+        {
+          "title": "Choosing a landing page that fits your budget",
+          "path": "/blog/landing-page-cost/",
+          "excerpt": "Compare the cost of building it yourself, hiring a designer or bringing in a campaign team. Include maintenance and measurement in your plan.",
+          "minutes": 7,
+          "cover": {
+            "src": "/blog-covers/351660b22c7fd68b-960.webp",
+            "srcSet": "/blog-covers/351660b22c7fd68b-480.webp 480w, /blog-covers/351660b22c7fd68b-960.webp 960w",
+            "alt": "Tablet on a wooden desk showing a hand-drawn landing page wireframe with logo, call-to-action button, video and testimonial sections"
+          }
+        }
+      ]
+    }
+  }
+}

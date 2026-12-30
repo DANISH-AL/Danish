@@ -1,0 +1,15 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page svc-page blog-page blog-post-page",
+    "chatter": "blog-article"
+  },
+  "BlogBoot": {
+    "heads": {
+      "en": {
+        "title": "Landing Page Cost in 2026: What Drives the Price",
+        "description": "How much a landing page costs, from builders and templates to custom builds. What pushes the price up, yearly running costs, and what to ask before you pay a deposit.",
+        "imageAlt": "Tablet on a wooden desk showing a hand-drawn landing page wireframe with logo, call-to-action button, video and testimonial sections"
+      }
+    }
+  }
+}

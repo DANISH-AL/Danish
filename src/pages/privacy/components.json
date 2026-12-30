@@ -1,0 +1,9 @@
+{
+  "BodyAttrs": {
+    "className": "privacy-page",
+    "chatter": "privacy"
+  },
+  "PageBoot": {
+    "greet": "atPrivacy"
+  }
+}

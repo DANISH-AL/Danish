@@ -1,0 +1,335 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page svc-page",
+    "chatter": "services-company"
+  },
+  "ServiceView": {
+    "page": {
+      "path": "/services/company-profile/",
+      "slug": "company-profile",
+      "articles": [
+        "company-profile-price",
+        "own-your-domain",
+        "website-cost"
+      ],
+      "meta": {
+        "title": {
+          "en": "Company Website Design & Development from $990 | DANISH"
+        },
+        "description": {
+          "en": "A company website that earns trust before the first call: 2–10 pages from $990, fast static build, bilingual if you need it, and every account in your name."
+        }
+      },
+      "crumb": {
+        "en": "Company website"
+      },
+      "eyebrow": {
+        "en": "Company websites"
+      },
+      "h1": {
+        "en": "Company website design and development"
+      },
+      "hook": {
+        "en": "Show people how your business works and keep control of every account."
+      },
+      "lead": {
+        "en": "Give potential clients, partners and applicants a clear view of your business. The pages load quickly on mobile and you control each account."
+      },
+      "chips": [
+        {
+          "en": "From $990"
+        },
+        {
+          "en": "1–3 weeks"
+        },
+        {
+          "en": "Three months of fixes"
+        }
+      ],
+      "wa": {
+        "en": "Hi DANISH, I'd like a quote for a company website."
+      },
+      "answer": {
+        "en": "A 2–5 page company website starts at $990 and takes about a week. A 6–10 page corporate site starts at $1,490. With a CMS, so your team can post news and projects, from $1,690. Every package includes a responsive design, on-page SEO and deployment."
+      },
+      "glance": {
+        "tag": {
+          "en": "Every login & domain registered in your name"
+        },
+        "stats": [
+          {
+            "label": {
+              "en": "Company Website"
+            },
+            "prefix": {
+              "en": "from"
+            },
+            "tier": "cp-static",
+            "detail": {
+              "en": "2–5 pages · about 1 week"
+            }
+          },
+          {
+            "label": {
+              "en": "Corporate Site"
+            },
+            "prefix": {
+              "en": "from"
+            },
+            "tier": "corp-static",
+            "detail": {
+              "en": "6–10 pages · 1–2 weeks"
+            }
+          },
+          {
+            "label": {
+              "en": "With Team CMS"
+            },
+            "prefix": {
+              "en": "from"
+            },
+            "tier": "cp-cms",
+            "detail": {
+              "en": "Post articles, projects & galleries"
+            }
+          },
+          {
+            "label": {
+              "en": "Payment Terms"
+            },
+            "value": {
+              "en": "50% / 50%"
+            },
+            "detail": {
+              "en": "2 stages: upfront & handover"
+            }
+          }
+        ],
+        "perksLabel": {
+          "en": "All packages include"
+        },
+        "perks": [
+          {
+            "en": "Responsive design"
+          },
+          {
+            "en": "On-page SEO"
+          },
+          {
+            "en": "WhatsApp & form"
+          },
+          {
+            "en": "Full deployment"
+          },
+          {
+            "en": "100% code & logins"
+          },
+          {
+            "en": "Analytics & Meta Pixel"
+          }
+        ]
+      },
+      "cases": [
+        {
+          "slug": "shahmeer",
+          "note": {
+            "en": "Interactive portfolio"
+          }
+        },
+        {
+          "slug": "palette",
+          "note": {
+            "en": "Colour picker"
+          }
+        },
+        {
+          "slug": "business",
+          "note": {
+            "en": "Operations dashboard"
+          }
+        }
+      ],
+      "fit": {
+        "title": {
+          "en": "People usually come to me because"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "A first website"
+            },
+            "body": {
+              "en": "When a prospect looks up the business, the only result may be an old social profile."
+            }
+          },
+          {
+            "title": {
+              "en": "A site nobody wants to update"
+            },
+            "body": {
+              "en": "The pages load slowly, and a simple edit can break a plugin installed years ago."
+            }
+          },
+          {
+            "title": {
+              "en": "Lost access to the site"
+            },
+            "body": {
+              "en": "A previous developer still controls the accounts. Even replacing a photo means waiting weeks for a reply."
+            }
+          },
+          {
+            "title": {
+              "en": "Unexpected annual costs"
+            },
+            "body": {
+              "en": "A low introductory fee gave way to a much larger renewal bill in the second year."
+            }
+          }
+        ]
+      },
+      "tiers": {
+        "title": {
+          "en": "Company website packages"
+        },
+        "lead": {
+          "en": "Most businesses need 2–5 pages. Pick a CMS if your team posts news or new work regularly."
+        },
+        "ids": [
+          "cp-static",
+          "cp-cms",
+          "corp-static",
+          "corp-cms"
+        ],
+        "pick": "cp-static"
+      },
+      "handover": {
+        "title": {
+          "en": "What you receive at handover"
+        },
+        "items": [
+          {
+            "en": "Domain ownership and the details to manage it yourself"
+          },
+          {
+            "en": "The hosting or deploy account, in your name"
+          },
+          {
+            "en": "The full source code"
+          },
+          {
+            "en": "Admin access, for CMS packages"
+          },
+          {
+            "en": "Access to your configured Google Analytics 4, Meta Pixel and Search Console accounts"
+          },
+          {
+            "en": "Rights to the work, in a written contract"
+          }
+        ]
+      },
+      "note": {
+        "title": {
+          "en": "For companies and institutions"
+        },
+        "body": {
+          "en": "I provide an itemised estimate, agreement and invoices. For a bilingual website, we plan the content for both languages and review each version together."
+        }
+      },
+      "faqs": [
+        {
+          "q": {
+            "en": "Can our team update the content?"
+          },
+          "a": {
+            "en": "Yes. With a CMS your team can publish articles, update project pages and manage photos from a dashboard."
+          }
+        },
+        {
+          "q": {
+            "en": "Can the site be in two languages?"
+          },
+          "a": {
+            "en": "Yes. I can build both language versions and price them according to the number of pages."
+          }
+        },
+        {
+          "q": {
+            "en": "Can you move content from our old site?"
+          },
+          "a": {
+            "en": "Yes. Share your current URL so I can estimate the work and include it in the proposal."
+          }
+        },
+        {
+          "q": {
+            "en": "What happens after the 3-month warranty?"
+          },
+          "a": {
+            "en": "Your site stays online under your control. You can book individual updates from $90 each or arrange ongoing monthly support."
+          }
+        },
+        {
+          "q": {
+            "en": "Whose name is the domain in?"
+          },
+          "a": {
+            "en": "Yours, or your company's."
+          }
+        },
+        {
+          "q": {
+            "en": "Will you get me to page one of Google?"
+          },
+          "a": {
+            "en": "No one can guarantee a search position. I write titles and descriptions, organise the headings, create a sitemap and optimise page speed. Your content and the competition also affect visibility."
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Company Website Design & Development from $990 | DANISH",
+        "description": "A company website that earns trust before the first call: 2–10 pages from $990, fast static build, bilingual if you need it, and every account in your name.",
+        "imageAlt": "Hi, I’m DANISH, fullstack developer — the DANISH mascot says hello"
+      }
+    },
+    "articles": {
+      "en": [
+        {
+          "title": "How to budget for a company website",
+          "path": "/blog/company-website-cost/",
+          "excerpt": "Compare page layouts, editorial access and yearly expenses before you accept a website proposal.",
+          "minutes": 6,
+          "cover": {
+            "src": "/blog-covers/business.avif",
+            "alt": "Office team gathered around a laptop, reviewing a company website"
+          }
+        },
+        {
+          "title": "Who controls your website after launch?",
+          "path": "/blog/own-your-domain-hosting-code/",
+          "excerpt": "Check your access to the domain, hosting and project files while the developer is still available to help.",
+          "minutes": 5,
+          "cover": {
+            "src": "/blog-covers/a64f4391af5ec03e-960.webp",
+            "srcSet": "/blog-covers/a64f4391af5ec03e-480.webp 480w, /blog-covers/a64f4391af5ec03e-960.webp 960w",
+            "alt": "A set of keys, a USB drive, a tied folder and a signed sheet of paper on a wooden desk"
+          }
+        },
+        {
+          "title": "Budgeting for a website in Indonesia",
+          "path": "/blog/website-cost-indonesia/",
+          "excerpt": "Break down a proposal into design, domain registration and hosting. Then compare what each option will cost to renew.",
+          "minutes": 6,
+          "cover": {
+            "src": "/blog-covers/5ae5070ccb4621ea-960.webp",
+            "srcSet": "/blog-covers/5ae5070ccb4621ea-480.webp 480w, /blog-covers/5ae5070ccb4621ea-960.webp 960w",
+            "alt": "A wooden office desk with a laptop, a printed quote, a calculator and a glass of black coffee"
+          }
+        }
+      ]
+    }
+  }
+}

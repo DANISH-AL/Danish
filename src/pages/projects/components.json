@@ -1,0 +1,9 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page",
+    "chatter": "projects"
+  },
+  "ProjectsView": {
+    "lang": "en"
+  }
+}

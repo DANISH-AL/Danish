@@ -1,0 +1,17 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page case-page",
+    "chatter": "case"
+  },
+  "CaseView": {
+    "slug": "minority",
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Minority — DANISH",
+        "description": "A mobile space for community conversations, local meetups, support and video guides.",
+        "imageAlt": "Minority"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page case-page",
+    "chatter": "case"
+  },
+  "CaseView": {
+    "slug": "profile",
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Developer Profile — DANISH",
+        "description": "An illustrated GitHub profile with a short introduction and a direct path into my code.",
+        "imageAlt": "Developer Profile"
+      }
+    }
+  }
+}

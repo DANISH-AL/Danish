@@ -1,0 +1,364 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page svc-page",
+    "chatter": "services-landing"
+  },
+  "ServiceView": {
+    "page": {
+      "path": "/services/landing-page/",
+      "slug": "landing-page",
+      "articles": [
+        "landing-page-price",
+        "landing-page-speed",
+        "website-cost"
+      ],
+      "meta": {
+        "title": {
+          "en": "Landing Page Design & Development from $490 | DANISH"
+        },
+        "description": {
+          "en": "A fast, single-purpose landing page for your ads or launch, from $490 and ready in 2–5 working days. Fixed quote, code and accounts in your name."
+        }
+      },
+      "crumb": {
+        "en": "Landing page"
+      },
+      "eyebrow": {
+        "en": "Landing pages"
+      },
+      "h1": {
+        "en": "Landing page design and development"
+      },
+      "hook": {
+        "en": "A quick page that helps visitors message you or place an order."
+      },
+      "lead": {
+        "en": "Give your campaign, product or promotion a page of its own. Show the value of the offer and make it simple to ask a question or buy."
+      },
+      "chips": [
+        {
+          "en": "From $490"
+        },
+        {
+          "en": "2–5 working days"
+        },
+        {
+          "en": "Three months of fixes"
+        }
+      ],
+      "wa": {
+        "en": "Hi DANISH, I need a landing page."
+      },
+      "answer": {
+        "en": "A static landing page starts at $490 and takes 2–4 working days. With an admin panel it starts at $890 and takes 3–5. Both include 4–6 sections, a phone-first layout, a contact form, basic SEO and deployment, counted from when your content arrives."
+      },
+      "glance": {
+        "tag": {
+          "en": "Timeline starts once content arrives"
+        },
+        "stats": [
+          {
+            "label": {
+              "en": "Static Build"
+            },
+            "prefix": {
+              "en": "from"
+            },
+            "tier": "lp-static",
+            "detail": {
+              "en": "2–4 working days · $0/mo host"
+            }
+          },
+          {
+            "label": {
+              "en": "With CMS Admin"
+            },
+            "prefix": {
+              "en": "from"
+            },
+            "tier": "lp-cms",
+            "detail": {
+              "en": "3–5 working days · self-editable"
+            }
+          },
+          {
+            "label": {
+              "en": "Page Scope"
+            },
+            "value": {
+              "en": "4–6 Sections"
+            },
+            "detail": {
+              "en": "Offer, proof, FAQ & direct CTA"
+            }
+          },
+          {
+            "label": {
+              "en": "Terms & Warranty"
+            },
+            "value": {
+              "en": "50% / 50%"
+            },
+            "detail": {
+              "en": "3-month bug-fix warranty"
+            }
+          }
+        ],
+        "perksLabel": {
+          "en": "Both include"
+        },
+        "perks": [
+          {
+            "en": "Phone-first layout"
+          },
+          {
+            "en": "Pre-filled WhatsApp"
+          },
+          {
+            "en": "Contact form"
+          },
+          {
+            "en": "Basic SEO"
+          },
+          {
+            "en": "Domain, DNS & SSL"
+          },
+          {
+            "en": "Analytics & Meta Pixel"
+          }
+        ]
+      },
+      "cases": [
+        {
+          "slug": "shahmeer",
+          "note": {
+            "en": "Interactive portfolio"
+          }
+        },
+        {
+          "slug": "palette",
+          "note": {
+            "en": "Colour picker"
+          }
+        },
+        {
+          "slug": "business",
+          "note": {
+            "en": "Operations dashboard"
+          }
+        }
+      ],
+      "fit": {
+        "title": {
+          "en": "A good fit if you"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Plan to advertise"
+            },
+            "body": {
+              "en": "Give each Meta or Google ad a destination that explains the offer and makes the next step clear."
+            }
+          },
+          {
+            "title": {
+              "en": "Are launching an offer"
+            },
+            "body": {
+              "en": "Share a dedicated product page in your ads, posts and messages while keeping your main site intact."
+            }
+          },
+          {
+            "title": {
+              "en": "See visitors leave early"
+            },
+            "body": {
+              "en": "A heavy page or a confusing layout can lose potential buyers before they reach the offer."
+            }
+          }
+        ]
+      },
+      "speed": {
+        "title": {
+          "en": "A slow landing page can waste part of your ad budget"
+        },
+        "body": [
+          {
+            "en": "A paid click counts even if the visitor leaves while the page loads. The sooner they can see your offer, the sooner they can decide whether it fits."
+          },
+          {
+            "en": "I build static landing pages so the host can deliver the finished page immediately. Visitors can read the offer while images further down load."
+          }
+        ]
+      },
+      "included": {
+        "title": {
+          "en": "What you get"
+        },
+        "items": [
+          {
+            "en": "A 4–6 section page covering the offer, benefits, proof, questions and next step"
+          },
+          {
+            "en": "A layout designed for phones first"
+          },
+          {
+            "en": "Email or WhatsApp links that open a ready-to-send message"
+          },
+          {
+            "en": "A contact form"
+          },
+          {
+            "en": "Basic SEO: title, description and page structure"
+          },
+          {
+            "en": "Domain, DNS and SSL set up until it's live"
+          },
+          {
+            "en": "Setup for Google Analytics 4, Meta Pixel and Search Console included in the fee"
+          }
+        ]
+      },
+      "tiers": {
+        "title": {
+          "en": "Landing page packages"
+        },
+        "lead": {
+          "en": "Go static if the content rarely changes. Pick the CMS version if you want to edit text and images yourself."
+        },
+        "ids": [
+          "lp-static",
+          "lp-cms"
+        ],
+        "pick": "lp-static"
+      },
+      "timeline": {
+        "title": {
+          "en": "A typical 4-day schedule"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Day 1"
+            },
+            "body": {
+              "en": "We outline the page and agree on the copy. You supply the logo, photos and offer."
+            }
+          },
+          {
+            "title": {
+              "en": "Days 2–3"
+            },
+            "body": {
+              "en": "I build the design and share a working link for you to test on mobile."
+            }
+          },
+          {
+            "title": {
+              "en": "Day 4"
+            },
+            "body": {
+              "en": "I make the agreed edits and publish to your domain after the final payment."
+            }
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "q": {
+            "en": "Can it be done faster?"
+          },
+          "a": {
+            "en": "I can check for an earlier slot if the content is ready. A static page typically takes 2–4 working days."
+          }
+        },
+        {
+          "q": {
+            "en": "Can I use my own domain?"
+          },
+          "a": {
+            "en": "Yes. I can also register a new domain in your name if needed."
+          }
+        },
+        {
+          "q": {
+            "en": "Can I change the text myself?"
+          },
+          "a": {
+            "en": "You can edit a CMS page yourself. For static pages I include three small changes in the first year."
+          }
+        },
+        {
+          "q": {
+            "en": "Can you add Meta Pixel or Google Analytics?"
+          },
+          "a": {
+            "en": "Yes. Each package includes Google Analytics 4, Meta Pixel and Search Console setup. I configure email and WhatsApp clicks as conversions and give you access to every account. If you already advertise on Meta, send your existing pixel ID."
+          }
+        },
+        {
+          "q": {
+            "en": "What if I need more pages later?"
+          },
+          "a": {
+            "en": "Another page using the same design starts at $90. A company site package can cost less if you plan to add several pages."
+          }
+        },
+        {
+          "q": {
+            "en": "Will you get me to page one of Google?"
+          },
+          "a": {
+            "en": "No one can guarantee a search position. I write titles and descriptions, organise the headings, create a sitemap and optimise page speed. Your content and the competition also affect visibility."
+          }
+        }
+      ]
+    },
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Landing Page Design & Development from $490 | DANISH",
+        "description": "A fast, single-purpose landing page for your ads or launch, from $490 and ready in 2–5 working days. Fixed quote, code and accounts in your name.",
+        "imageAlt": "Hi, I’m DANISH, fullstack developer — the DANISH mascot says hello"
+      }
+    },
+    "articles": {
+      "en": [
+        {
+          "title": "Choosing a landing page that fits your budget",
+          "path": "/blog/landing-page-cost/",
+          "excerpt": "Compare the cost of building it yourself, hiring a designer or bringing in a campaign team. Include maintenance and measurement in your plan.",
+          "minutes": 7,
+          "cover": {
+            "src": "/blog-covers/351660b22c7fd68b-960.webp",
+            "srcSet": "/blog-covers/351660b22c7fd68b-480.webp 480w, /blog-covers/351660b22c7fd68b-960.webp 960w",
+            "alt": "Tablet on a wooden desk showing a hand-drawn landing page wireframe with logo, call-to-action button, video and testimonial sections"
+          }
+        },
+        {
+          "title": "How to speed up a landing page for mobile ads",
+          "path": "/blog/fast-landing-pages/",
+          "excerpt": "Test the trip from an ad to the first useful tap. A simple phone check can uncover problems that a laptop hides.",
+          "minutes": 6,
+          "cover": {
+            "src": "/blog-covers/e08979e94d9423e3-960.webp",
+            "srcSet": "/blog-covers/e08979e94d9423e3-480.webp 480w, /blog-covers/e08979e94d9423e3-960.webp 960w",
+            "alt": "A hand holding a phone showing a page that is still loading, on a busy street at dusk"
+          }
+        },
+        {
+          "title": "Budgeting for a website in Indonesia",
+          "path": "/blog/website-cost-indonesia/",
+          "excerpt": "Break down a proposal into design, domain registration and hosting. Then compare what each option will cost to renew.",
+          "minutes": 6,
+          "cover": {
+            "src": "/blog-covers/5ae5070ccb4621ea-960.webp",
+            "srcSet": "/blog-covers/5ae5070ccb4621ea-480.webp 480w, /blog-covers/5ae5070ccb4621ea-960.webp 960w",
+            "alt": "A wooden office desk with a laptop, a printed quote, a calculator and a glass of black coffee"
+          }
+        }
+      ]
+    }
+  }
+}

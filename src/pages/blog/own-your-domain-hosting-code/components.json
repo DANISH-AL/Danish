@@ -1,0 +1,15 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page svc-page blog-page blog-post-page",
+    "chatter": "blog-article"
+  },
+  "BlogBoot": {
+    "heads": {
+      "en": {
+        "title": "Own Your Domain, Hosting and Code: A Handover Checklist",
+        "description": "If the developer owns your domain and hosting, they own your website. What to ask before hiring, and the accounts and files to collect when the site is handed over.",
+        "imageAlt": "A set of keys, a USB drive, a tied folder and a signed sheet of paper on a wooden desk"
+      }
+    }
+  }
+}

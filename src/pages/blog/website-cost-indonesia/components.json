@@ -1,0 +1,15 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page svc-page blog-page blog-post-page",
+    "chatter": "blog-article"
+  },
+  "BlogBoot": {
+    "heads": {
+      "en": {
+        "title": "What a Website Really Costs in Indonesia",
+        "description": "Domain, hosting, the build and the renewal costs nobody mentions up front. A freelance developer's plain breakdown of website prices in Indonesia.",
+        "imageAlt": "A wooden office desk with a laptop, a printed quote, a calculator and a glass of black coffee"
+      }
+    }
+  }
+}

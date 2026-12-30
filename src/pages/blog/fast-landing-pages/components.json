@@ -1,0 +1,15 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page svc-page blog-page blog-post-page",
+    "chatter": "blog-article"
+  },
+  "BlogBoot": {
+    "heads": {
+      "en": {
+        "title": "Fast Landing Pages: Stop Wasting Paid Ad Clicks",
+        "description": "You pay for every ad click, even when the page never loads. How page speed affects ad results on mobile, what slows landing pages down, and what to fix first.",
+        "imageAlt": "A hand holding a phone showing a page that is still loading, on a busy street at dusk"
+      }
+    }
+  }
+}
