@@ -196,7 +196,7 @@
     },
     {
       "tone": "brand",
-      "value": "7",
+      "value": "9",
       "label": {
         "en": "Selected work"
       },
@@ -589,6 +589,104 @@
           "value": "README",
           "label": {
             "en": "Profile format"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "voltabeam",
+      "short": "VoltaBeam",
+      "client": "E-commerce storefront",
+      "year": 2026,
+      "url": "https://www.voltabeam.com/",
+      "cover": "assets/projects/voltabeam/hero.jpg",
+      "gallery": [
+        "assets/projects/voltabeam/detail.jpg"
+      ],
+      "disciplines": [
+        "web",
+        "backend"
+      ],
+      "stack": [
+        "E-commerce",
+        "Product storefront",
+        "Responsive UI"
+      ],
+      "title": {
+        "en": "VoltaBeam"
+      },
+      "category": {
+        "en": "E-commerce storefront"
+      },
+      "summary": {
+        "en": "An online storefront for hands-free magnetic COB LED work lighting and technical gear built for garages, workshops and roadside use."
+      },
+      "problem": {
+        "en": "Technical hardware buyers need clear product specs, runtime numbers and hands-free use cases without digging through cluttered spec sheets."
+      },
+      "approach": {
+        "en": "I built a fast, product-focused storefront highlighting the 3,000-lumen output, 360-degree magnetic mounting, USB-C rechargeable battery specs and a 90-day guarantee."
+      },
+      "metrics": [
+        {
+          "value": "3000",
+          "label": {
+            "en": "Lumens output"
+          }
+        },
+        {
+          "value": "90d",
+          "label": {
+            "en": "Money-back guarantee"
+          }
+        }
+      ]
+    },
+    {
+      "slug": "presentpanic",
+      "short": "Present Panic",
+      "client": "Lifestyle & gifting store",
+      "year": 2026,
+      "url": "https://www.presentpanic.com/",
+      "cover": "assets/projects/presentpanic/hero.jpg",
+      "gallery": [
+        "assets/projects/presentpanic/detail.jpg"
+      ],
+      "disciplines": [
+        "web",
+        "backend"
+      ],
+      "stack": [
+        "E-commerce",
+        "Curated catalog",
+        "Global checkout"
+      ],
+      "title": {
+        "en": "Present Panic"
+      },
+      "category": {
+        "en": "Curated gifting store"
+      },
+      "summary": {
+        "en": "An online lifestyle and curated gifting storefront featuring handmade keepsakes, ambient lighting, smart tech and worldwide delivery."
+      },
+      "problem": {
+        "en": "Shoppers looking for thoughtful gifts under time pressure need curated collections, clear pricing and fast checkout without endless scrolling."
+      },
+      "approach": {
+        "en": "I designed and built a clean editorial storefront organizing gifts into focused collections, with special offers, secure payments, a 60-day return policy and worldwide shipping."
+      },
+      "metrics": [
+        {
+          "value": "60d",
+          "label": {
+            "en": "Return policy"
+          }
+        },
+        {
+          "value": "Global",
+          "label": {
+            "en": "UK, US & worldwide"
           }
         }
       ]

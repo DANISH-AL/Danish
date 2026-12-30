@@ -1,0 +1,17 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page case-page",
+    "chatter": "case"
+  },
+  "CaseView": {
+    "slug": "presentpanic",
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "Present Panic — DANISH",
+        "description": "An online lifestyle and curated gifting storefront featuring handmade keepsakes, ambient lighting, smart tech and worldwide delivery.",
+        "imageAlt": "Present Panic"
+      }
+    }
+  }
+}

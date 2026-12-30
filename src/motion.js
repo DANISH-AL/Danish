@@ -6298,6 +6298,26 @@ declare([61434], (e) => {
                                       ),
                                     ],
                                   }),
+                                "Aspire Institute" === e.org &&
+                                  (0, a.jsx)("div", {
+                                    className: "journey__note",
+                                    style: {
+                                      padding: "12px",
+                                      width: "min(100%, 420px)",
+                                    },
+                                    children: (0, a.jsx)("img", {
+                                      src: "/assets/img/aspire-certificate.jpg",
+                                      alt: "Aspire Leaders Program Certificate — Danish Ali",
+                                      loading: "lazy",
+                                      decoding: "async",
+                                      style: {
+                                        width: "100%",
+                                        height: "auto",
+                                        marginBottom: 0,
+                                        borderRadius: "10px",
+                                      },
+                                    }),
+                                  }),
                               ],
                             }),
                           ],

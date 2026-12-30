@@ -1,0 +1,17 @@
+{
+  "BodyAttrs": {
+    "className": "projects-page case-page",
+    "chatter": "case"
+  },
+  "CaseView": {
+    "slug": "voltabeam",
+    "lang": "en",
+    "heads": {
+      "en": {
+        "title": "VoltaBeam — DANISH",
+        "description": "An online storefront for hands-free magnetic COB LED work lighting and technical gear built for garages, workshops and roadside use.",
+        "imageAlt": "VoltaBeam"
+      }
+    }
+  }
+}
